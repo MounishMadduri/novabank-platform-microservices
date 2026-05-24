@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+        <include file="db/changelog/V1_create_customer_table.xml"/>
+        <include file="db/changelog/V2__create_app_users_table.sql"/>
+        <include file="db/changelog/V3__create_loans_table.sql"/>
+        <include file="db/changelog/V4__create_accounts_table.sql"/>
+        <include file="db/changelog/V5__create_transaction_ledger_table.sql"/>
+        <include file="db/changelog/V6__add_version_to_loans.sql"/>
+</databaseChangeLog>

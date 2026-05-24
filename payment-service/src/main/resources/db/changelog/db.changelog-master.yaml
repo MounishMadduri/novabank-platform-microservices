@@ -1,0 +1,5 @@
+databaseChangeLog:
+
+  - include:
+      file:
+        db/changelog/V1__create_loan_disbursements_table.sql
